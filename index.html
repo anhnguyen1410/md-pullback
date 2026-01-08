@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MD Pullback Playbook</title>
+
+  <style>
+    :root {
+      --bg: #0e1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #58a6ff;
+      --border: #30363d;
+      --success: #3fb950;
+      --danger: #f85149;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 48px 20px 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 28px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      margin-top: 24px;
+      font-size: 1.1rem;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      background: rgba(88,166,255,0.15);
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .rule {
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+      margin: 16px 0;
+      color: var(--text);
+    }
+
+    .ok {
+      color: var(--success);
+      font-weight: 500;
+    }
+
+    .no {
+      color: var(--danger);
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 40px 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>MD Pullback Playbook</h1>
+  <p>Momentum Deceleration – Đọc sự im lặng của thị trường</p>
+</header>
+
+<main>
+
+  <!-- CARD 1 -->
+  <section class="card">
+    <span class="tag">Core Concept</span>
+    <h2>1. MD Pullback là gì?</h2>
+
+    <p>
+      <strong>MD (Momentum Deceleration)</strong> không phải là đảo chiều,
+      mà là <em>sự giảm tốc của động lượng trong xu hướng đang tồn tại</em>.
+    </p>
+
+    <div class="rule">
+      Giá vẫn đi đúng hướng xu hướng chính,  
+      nhưng lực đẩy không còn bùng nổ → thị trường cần “nghỉ”.
+    </div>
+
+    <ul>
+      <li>Không bắt đáy / đỉnh</li>
+      <li>Không trade ngược xu hướng</li>
+      <li>Chỉ re-entry khi thị trường đã “thở xong”</li>
+    </ul>
+  </section>
+
+  <!-- CARD 2 -->
+  <section class="card">
+    <span class="tag">Bollinger Band</span>
+    <h2>2. Vị trí BB hợp lệ cho MD Pullback</h2>
+
+    <h3>🟢 Vị trí A – Pullback nông</h3>
+    <ul>
+      <li>Giá từ ngoài band trên → vào trong BB</li>
+      <li>Không chạm mid band</li>
+      <li>BB song song / hơi dốc theo xu hướng</li>
+    </ul>
+    <p class="ok">→ Vị trí MD Pullback chất lượng cao</p>
+
+    <h3>🟡 Vị trí B – Mid band support</h3>
+    <ul>
+      <li>Giá test mid band rồi bật lên</li>
+      <li>Band không bóp mạnh</li>
+    </ul>
+
+    <h3>🔴 Không hợp lệ</h3>
+    <ul>
+      <li>Giá đóng dưới mid band</li>
+      <li>BB bóp ngang kéo dài</li>
+      <li>Band trên dốc xuống rõ rệt</li>
+    </ul>
+    <p class="no">→ Không phải MD Pullback</p>
+  </section>
+
+  <!-- CARD 3 -->
+  <section class="card">
+    <span class="tag">Heiken Ashi</span>
+    <h2>3. Cấu trúc nến HA trong MD</h2>
+
+    <ul>
+      <li>1 nến HA đỏ thân lớn (mother candle)</li>
+      <li>2–3 nến HA nhỏ nằm gọn bên trong</li>
+      <li>Không có follow-through giảm mạnh</li>
+    </ul>
+
+    <div class="rule">
+      Thị trường đang “khóa biên độ” để hấp thụ lực.
+    </div>
+  </section>
+
+  <!-- CARD 4 -->
+  <section class="card">
+    <span class="tag">Stochastic</span>
+    <h2>4. Stochastic trong MD Pullback</h2>
+
+    <ul>
+      <li>Giảm từ vùng quá mua</li>
+      <li>Có thể xuống dưới 50</li>
+      <li><strong>Không cần</strong> về quá bán</li>
+      <li>Bullish cross trở lại</li>
+    </ul>
+
+    <p class="ok">
+      Bullish cross trong vùng trung tính  
+      → tín hiệu tiếp diễn xu hướng
+    </p>
+  </section>
+
+  <!-- CARD 5 -->
+  <section class="card">
+    <span class="tag">Volume</span>
+    <h2>5. Volume xác nhận MD</h2>
+
+    <ul>
+      <li>Volume giảm dần trong pha điều chỉnh</li>
+      <li>Không có volume xả mạnh</li>
+      <li>Volume tăng lại khi re-entry</li>
+    </ul>
+
+    <div class="rule">
+      Giá điều chỉnh nhưng không có ai bán thật.
+    </div>
+  </section>
+
+  <!-- CARD 6 -->
+  <section class="card">
+    <span class="tag">Execution</span>
+    <h2>6. Re-entry & Quản lý lệnh</h2>
+
+    <ul>
+      <li>Entry khi HA xanh trở lại</li>
+      <li>Stoch bullish cross</li>
+      <li>SL dưới đáy mother candle</li>
+      <li>TP: đỉnh cũ hoặc band trên mới</li>
+    </ul>
+
+    <p class="ok">
+      Đây là trade theo cấu trúc – không phải đoán.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  MD Pullback Playbook · Internal Use · 2026
+</footer>
+
+</body>
+</html>
